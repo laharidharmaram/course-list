@@ -1,0 +1,45 @@
+body{
+    background-color:lightsteelblue;
+    font-family: 'Times New Roman';
+}
+#wrapper{
+    background-color:whitesmoke;
+    width: 50%;
+    margin: 20px auto;
+}
+header{
+    background-color:cadetblue;
+}
+h1{
+    text-align:center;
+}
+h2{
+    text-align:center;
+}
+h3{
+    padding:10px;
+}
+form{
+    text-align:center;
+}
+#course-list ul{
+    list-style-type:none;
+    padding:opx;
+}
+#course-list li{
+    padding:10px;
+    margin-bottom:30px;
+    border: 2px solid #ddd;
+}
+.delete{
+    background-color: red;
+    color:white;
+    cursor:pointer;
+    float:right;
+    padding:3px
+}
+#add-course button{
+    background-color: green;
+    color: white;
+    border:2px solid;
+}
